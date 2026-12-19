@@ -1,14 +1,10 @@
 # Hi, I’m Siim Armaa 👋
 
-I’m a Linux systems administrator with a soft spot for problems that don’t have a checkbox in a control panel. I like tracking down why a service went offline and writing the automation that keeps it from happening again.
+I’m a systems administrator focused on Linux, infrastructure automation, and networking. I like solving problems that don’t have a checkbox in a control panel.
 
-At home, I run a homelab where I self-host services, experiment with networking, and occasionally turn a five-minute change into an evening of troubleshooting.
+When a service goes down, I want to know what changed, why it failed, and how to catch it sooner next time. That’s what draws me to monitoring and automation.
 
-## A few things I’ve built
-
-- **[Kubernetes helpers](https://github.com/siimaarmaa/kubernetes-bash)** · Bash scripts that export a namespace’s resources as clean YAML and show CPU and memory requests and limits across pods.
-- **[Server setup with Ansible](https://github.com/siimaarmaa/Siim-Ansible)** · A playbook that installs nginx and MySQL, creates two databases, and publishes a static page.
-- **[Raspberry Pi photo frame](https://github.com/siimaarmaa/raspberry-pi-pildiraam)** · A digital frame I can update from my phone. Two PHP files handle the slideshow and photo uploads.
+My homelab is where I get to follow my curiosity. I self-host services, experiment with virtual machines and containers, and occasionally turn a five-minute network change into an evening of troubleshooting.
 
 ## Tools I use
 
