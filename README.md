@@ -1,28 +1,21 @@
-# Siim Armaa
+# Hi, I’m Siim Armaa 👋
 
-### Systems Administrator · DevOps · Infrastructure
+I’m a Linux systems administrator with a soft spot for problems that don’t have a checkbox in a control panel. I like tracking down why a service went offline and writing the automation that keeps it from happening again.
 
-I build, automate and maintain infrastructure — with a strong focus on Linux, self-hosting, networking and reliable systems.
+At home, I run a homelab where I self-host services, experiment with networking, and occasionally turn a five-minute change into an evening of troubleshooting.
 
-My homelab is my playground: servers, containers, services, automation and the occasional incident that teaches me something new.
+## A few things I’ve built
 
-### What I work with
+- **[Kubernetes helpers](https://github.com/siimaarmaa/kubernetes-bash)** · Bash scripts that export a namespace’s resources as clean YAML and show CPU and memory requests and limits across pods.
+- **[Server setup with Ansible](https://github.com/siimaarmaa/Siim-Ansible)** · A playbook that installs nginx and MySQL, creates two databases, and publishes a static page.
+- **[Raspberry Pi photo frame](https://github.com/siimaarmaa/raspberry-pi-pildiraam)** · A digital frame I can update from my phone. Two PHP files handle the slideshow and photo uploads.
 
-`Linux` · `Docker` · `Proxmox` · `Bash` · `Python` · `PowerShell` · `Ansible` · `Git` · `CI/CD` · `Networking` · `Monitoring`
+## Tools I use
 
-### What I care about
+| Area | Tools |
+| --- | --- |
+| Systems and containers | Linux, Proxmox, Docker, Kubernetes |
+| Scripting | Bash, Python, PowerShell |
+| Infrastructure and delivery | Ansible, Terraform, Git, CI/CD |
 
-- ⚙️ Automating repetitive work
-- 🖥️ Keeping infrastructure reliable
-- 🔍 Finding the real cause when things break
-- 🔐 Building systems with security in mind
-- 📦 Self-hosting and understanding the entire stack
-- 🚀 Turning manual processes into repeatable ones
-
-I like solving infrastructure problems that don't have a neat checkbox in a control panel.
-
-If you're working on **infrastructure, automation, DevOps or something that just refuses to stay online** — I'd be happy to talk.
-
-### Let's connect
-
-[![GitHub](https://img.shields.io/badge/GitHub-siimaarmaa-181717?style=for-the-badge&logo=github)](https://github.com/siimaarmaa)
+If you’re into self-hosting, I’d love to hear what you run at home and which task you finally got around to automating.
